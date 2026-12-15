@@ -22,7 +22,7 @@ Gazyava Technologies LTD builds open-source software with an emphasis on **perfo
 
 ### Heil
 
-**A library for the Zig programming language**
+**Heil to all of our python brothers. Rich-like lib for Zig**
 
 </td>
 <td>
