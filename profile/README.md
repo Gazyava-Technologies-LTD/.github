@@ -69,6 +69,8 @@ Transparent development and community feedback.
 
 ## Get involved
 
+![our idol](https://i1.sndcdn.com/artworks-kiApJRaxBfZmc2cT-LyvG3w-t500x500.jpg)
+
 - Browse our [repositories](https://github.com/orgs/Gazyava-Technologies-LTD/repositories)
 - Report bugs or suggest improvements in [project issues](https://github.com/Gazyava-Technologies-LTD/Heil/issues)
 - Fork a project and submit a pull request
