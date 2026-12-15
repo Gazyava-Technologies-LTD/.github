@@ -1,62 +1,83 @@
 <div align="center">
 
-# Gazyava Technologies LTD
+# Gazyava Technologies LTD.
 
-**Open-source tools for modern systems development.**
+**Open-source software for systems development.**
 
-[![Organization](https://img.shields.io/badge/GitHub-Gazyava--Technologies--LTD-181717?style=for-the-badge&logo=github)](https://github.com/Gazyava-Technologies-LTD)
-[![Zig](https://img.shields.io/badge/Zig-Systems%20Programming-F7A41D?style=for-the-badge&logo=zig&logoColor=white)](https://ziglang.org)
+[![GitHub](https://img.shields.io/badge/GitHub-Gazyava--Technologies--LTD-181717?style=for-the-badge&logo=github)](https://github.com/Gazyava-Technologies-LTD)
+[![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white)](https://github.com/topics/zig)
+[![Open Source](https://img.shields.io/badge/Open%20Source-3DA639?style=for-the-badge&logo=open-source-initiative&logoColor=white)](https://github.com/orgs/Gazyava-Technologies-LTD/repositories)
 
 </div>
 
-## About
+## About us
 
-Gazyava Technologies LTD builds open-source software with a focus on **performance, simplicity, and developer experience**. We share practical tools and libraries for the systems programming community.
+Gazyava Technologies LTD builds open-source software with an emphasis on **performance, clarity, and practical developer experience**.
 
-## Featured Project
+## Featured project
 
 <table>
-  <tr>
-    <td width="180" align="center">
-      <a href="https://github.com/Gazyava-Technologies-LTD/Heil">
-        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="96" alt="GitHub">
-      </a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/Gazyava-Technologies-LTD/Heil">Heil</a></h3>
-      A library for the Zig programming language.
-      <br><br>
-      <a href="https://github.com/Gazyava-Technologies-LTD/Heil"><img src="https://img.shields.io/github/stars/Gazyava-Technologies-LTD/Heil?style=flat-square&color=f7a41d" alt="Stars"></a>
-      <a href="https://github.com/Gazyava-Technologies-LTD/Heil/issues"><img src="https://img.shields.io/github/issues/Gazyava-Technologies-LTD/Heil?style=flat-square&color=orange" alt="Issues"></a>
-      <a href="https://github.com/Gazyava-Technologies-LTD/Heil/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Gazyava-Technologies-LTD/Heil?style=flat-square&color=blue" alt="License"></a>
-    </td>
-  </tr>
+<tr>
+<td width="260" valign="middle" align="center">
+
+### Heil
+
+**A library for the Zig programming language**
+
+</td>
+<td>
+
+A focused systems library maintained by Gazyava Technologies LTD.
+
+[![Stars](https://img.shields.io/github/stars/Gazyava-Technologies-LTD/Heil?style=flat-square&color=f7a41d)](https://github.com/Gazyava-Technologies-LTD/Heil/stargazers)
+[![Issues](https://img.shields.io/github/issues/Gazyava-Technologies-LTD/Heil?style=flat-square&color=orange)](https://github.com/Gazyava-Technologies-LTD/Heil/issues)
+[![License](https://img.shields.io/github/license/Gazyava-Technologies-LTD/Heil?style=flat-square&color=blue)](https://github.com/Gazyava-Technologies-LTD/Heil/blob/main/LICENSE)
+
+<a href="https://github.com/Gazyava-Technologies-LTD/Heil"><b>View repository →</b></a>
+
+</td>
+</tr>
 </table>
 
-## Technologies
+## What we value
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white" alt="Zig">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Open%20Source-3DA639?style=for-the-badge&logo=open-source-initiative&logoColor=white" alt="Open Source">
-</p>
+<table>
+<tr>
+<td align="center" width="33%">
 
-## Get Involved
+### ⚡ Performance
 
-- Explore our [repositories](https://github.com/orgs/Gazyava-Technologies-LTD/repositories)
-- Report bugs or propose improvements through [GitHub Issues](https://github.com/Gazyava-Technologies-LTD/Heil/issues)
+Efficient foundations for modern systems.
+
+</td>
+<td align="center" width="33%">
+
+### 🔍 Clarity
+
+Readable code and straightforward APIs.
+
+</td>
+<td align="center" width="33%">
+
+### 🤝 Collaboration
+
+Transparent development and community feedback.
+
+</td>
+</tr>
+</table>
+
+## Get involved
+
+- Browse our [repositories](https://github.com/orgs/Gazyava-Technologies-LTD/repositories)
+- Report bugs or suggest improvements in [project issues](https://github.com/Gazyava-Technologies-LTD/Heil/issues)
 - Fork a project and submit a pull request
-- Share feedback with the community
-
-## Open Source Philosophy
-
-We believe useful software should be transparent, approachable, and collaborative. Our goal is to create well-documented tools that developers can understand, adopt, extend, and improve.
+- Share ideas and start a discussion with the community
 
 <div align="center">
 
-**Building in public. Improving together.**
+**Building useful software in public.**
 
-<sub>Gazyava Technologies LTD - Open-source software development</sub>
+<sub>Gazyava Technologies LTD. · Open-source software development</sub>
 
 </div>
