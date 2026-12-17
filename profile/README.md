@@ -14,7 +14,7 @@
 
 Gazyava Technologies LTD builds open-source software with an emphasis on **performance, clarity, and practical developer experience**.
 
-## Featured project
+## Featured projects
 
 <table>
 <tr>
@@ -34,6 +34,26 @@ A focused systems library maintained by Gazyava Technologies LTD.
 [![License](https://img.shields.io/github/license/Gazyava-Technologies-LTD/Heil?style=flat-square&color=blue)](https://github.com/Gazyava-Technologies-LTD/Heil/blob/main/LICENSE)
 
 <a href="https://github.com/Gazyava-Technologies-LTD/Heil"><b>View repository →</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="260" valign="middle" align="center">
+
+### AgyClient
+
+**A native desktop client for Antigravity 2.0**
+
+</td>
+<td>
+
+Chat with your coding agent, review diffs, and run tests in one window. Built with Flutter and Rust.
+
+[![Stars](https://img.shields.io/github/stars/Gazyava-Technologies-LTD/AgyClient?style=flat-square&color=f7a41d)](https://github.com/Gazyava-Technologies-LTD/AgyClient/stargazers)
+[![Issues](https://img.shields.io/github/issues/Gazyava-Technologies-LTD/AgyClient?style=flat-square&color=orange)](https://github.com/Gazyava-Technologies-LTD/AgyClient/issues)
+[![Release](https://img.shields.io/github/v/release/Gazyava-Technologies-LTD/AgyClient?style=flat-square&color=blue)](https://github.com/Gazyava-Technologies-LTD/AgyClient/releases/latest)
+
+<a href="https://github.com/Gazyava-Technologies-LTD/AgyClient"><b>View repository →</b></a> · <a href="https://github.com/Gazyava-Technologies-LTD/AgyClient/releases/latest"><b>Download →</b></a>
 
 </td>
 </tr>
