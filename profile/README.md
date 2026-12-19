@@ -2,7 +2,7 @@
 
 # Gazyava Technologies LTD.
 
-**Open-source software for systems development.**
+**Open-source developer tools, libraries, and desktop apps.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Gazyava--Technologies--LTD-181717?style=for-the-badge&logo=github)](https://github.com/Gazyava-Technologies-LTD)
 [![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white)](https://github.com/topics/zig)
@@ -22,12 +22,12 @@ Gazyava Technologies LTD builds open-source software with an emphasis on **perfo
 
 ### Heil
 
-**Heil to all of our python brothers. Rich-like lib for Zig**
+**Rich-inspired terminal formatting for Zig**
 
 </td>
 <td>
 
-A focused systems library maintained by Gazyava Technologies LTD.
+Render styled text, tables, Markdown, JSON, and progress bars to any `std.Io.Writer`. Heil has no external dependencies and needs no allocator.
 
 [![Stars](https://img.shields.io/github/stars/Gazyava-Technologies-LTD/Heil?style=flat-square&color=f7a41d)](https://github.com/Gazyava-Technologies-LTD/Heil/stargazers)
 [![Issues](https://img.shields.io/github/issues/Gazyava-Technologies-LTD/Heil?style=flat-square&color=orange)](https://github.com/Gazyava-Technologies-LTD/Heil/issues)
@@ -40,20 +40,36 @@ A focused systems library maintained by Gazyava Technologies LTD.
 <tr>
 <td width="260" valign="middle" align="center">
 
-### AgyClient
+### Repultion
 
-**A native desktop client for Antigravity 2.0**
+**A native desktop client for Antigravity 2.0 with multi-account compute clustering**
 
 </td>
 <td>
 
 Chat with your coding agent, review diffs, and run tests in one window. Built with Flutter and Rust.
 
-[![Stars](https://img.shields.io/github/stars/Gazyava-Technologies-LTD/AgyClient?style=flat-square&color=f7a41d)](https://github.com/Gazyava-Technologies-LTD/AgyClient/stargazers)
-[![Issues](https://img.shields.io/github/issues/Gazyava-Technologies-LTD/AgyClient?style=flat-square&color=orange)](https://github.com/Gazyava-Technologies-LTD/AgyClient/issues)
-[![Release](https://img.shields.io/github/v/release/Gazyava-Technologies-LTD/AgyClient?style=flat-square&color=blue)](https://github.com/Gazyava-Technologies-LTD/AgyClient/releases/latest)
+[![Stars](https://img.shields.io/github/stars/Gazyava-Technologies-LTD/Repultion?style=flat-square&color=f7a41d)](https://github.com/Gazyava-Technologies-LTD/Repultion/stargazers)
+[![Issues](https://img.shields.io/github/issues/Gazyava-Technologies-LTD/Repultion?style=flat-square&color=orange)](https://github.com/Gazyava-Technologies-LTD/Repultion/issues)
+[![Release](https://img.shields.io/github/v/release/Gazyava-Technologies-LTD/Repultion?style=flat-square&color=blue)](https://github.com/Gazyava-Technologies-LTD/Repultion/releases/latest)
 
-<a href="https://github.com/Gazyava-Technologies-LTD/AgyClient"><b>View repository →</b></a> · <a href="https://github.com/Gazyava-Technologies-LTD/AgyClient/releases/latest"><b>Download →</b></a>
+<a href="https://github.com/Gazyava-Technologies-LTD/Repultion"><b>View repository →</b></a> · <a href="https://github.com/Gazyava-Technologies-LTD/Repultion/releases/latest"><b>Download →</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="260" valign="middle" align="center">
+
+### GazChess
+
+**A desktop chess widget**
+
+</td>
+<td>
+
+Study positions, review PGN games, and replay mistakes with Stockfish 19. Board recognition and analysis run locally.
+
+<a href="https://github.com/Gazyava-Technologies-LTD/gazchess"><b>View repository →</b></a> · <a href="https://github.com/Gazyava-Technologies-LTD/gazchess/releases/latest"><b>Download →</b></a>
 
 </td>
 </tr>
@@ -92,7 +108,7 @@ Transparent development and community feedback.
 ![our idol](https://i1.sndcdn.com/artworks-kiApJRaxBfZmc2cT-LyvG3w-t500x500.jpg)
 
 - Browse our [repositories](https://github.com/orgs/Gazyava-Technologies-LTD/repositories)
-- Report bugs or suggest improvements in [project issues](https://github.com/Gazyava-Technologies-LTD/Heil/issues)
+- Report bugs or suggest improvements in the relevant repository’s Issues tab
 - Fork a project and submit a pull request
 - Share ideas and start a discussion with the community
 
