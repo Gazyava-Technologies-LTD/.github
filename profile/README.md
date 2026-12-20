@@ -40,6 +40,26 @@ Render styled text, tables, Markdown, JSON, and progress bars to any `std.Io.Wri
 <tr>
 <td width="260" valign="middle" align="center">
 
+### prime-zig
+
+**Primality tests and prime searches for Zig**
+
+</td>
+<td>
+
+Check any unsigned integer up to `u128`, find neighboring primes, count a range, or walk it one prime at a time. prime-zig has no external dependencies and needs no allocator.
+
+[![Stars](https://img.shields.io/github/stars/Gazyava-Technologies-LTD/prime-zig?style=flat-square&color=f7a41d)](https://github.com/Gazyava-Technologies-LTD/prime-zig/stargazers)
+[![Issues](https://img.shields.io/github/issues/Gazyava-Technologies-LTD/prime-zig?style=flat-square&color=orange)](https://github.com/Gazyava-Technologies-LTD/prime-zig/issues)
+[![License](https://img.shields.io/github/license/Gazyava-Technologies-LTD/prime-zig?style=flat-square&color=blue)](https://github.com/Gazyava-Technologies-LTD/prime-zig/blob/main/LICENSE)
+
+<a href="https://github.com/Gazyava-Technologies-LTD/prime-zig"><b>View repository →</b></a> · <a href="https://gazyava-technologies-ltd.github.io/prime-zig/"><b>Playground →</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="260" valign="middle" align="center">
+
 ### Repultion
 
 **A native desktop client for Antigravity 2.0 with multi-account compute clustering**
