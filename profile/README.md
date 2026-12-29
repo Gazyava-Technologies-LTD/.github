@@ -14,6 +14,10 @@
 
 Gazyava Technologies LTD builds open-source software with an emphasis on **performance, clarity, and practical developer experience**.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Gazyava-Technologies-LTD/.github/main/profile/assets/vibecoding-24h.png" width="320" height="320" alt="Вайбкодим 24 часа — челлендж" />
+</p>
+
 ## Featured projects
 
 <table>
